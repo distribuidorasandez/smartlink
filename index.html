@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Distribuidora de Calzado Sandez | Smartlink Oficial</title>
+  <meta name="description" content="Encuéntranos en Google Maps, contáctanos por WhatsApp (+57 317 4196677), Uber, Didi, Yango y síguenos en nuestras redes oficiales en Cali, Colombia." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Animated Background Mesh & Particles -->
+  <div class="bg-canvas">
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+    <div class="glow-orb orb-3"></div>
+    <div class="grid-overlay"></div>
+    <canvas id="particles-canvas"></canvas>
+  </div>
+
+  <main class="smartlink-container">
+    <!-- Top Floating Status Badge -->
+    <div class="status-pill reveal-item" style="--delay: 0.05s">
+      <span class="status-dot"></span>
+      <span id="store-schedule-status">Mayorista de Calzado &bull; Cali, Colombia</span>
+    </div>
+
+    <!-- Brand Header -->
+    <header class="brand-header reveal-item" style="--delay: 0.12s">
+      <div class="avatar-wrapper" id="brand-avatar">
+        <div class="avatar-ring"></div>
+        <div class="avatar-glow"></div>
+        <div class="avatar-inner">
+          <img src="logo.png" alt="Logo Distribuidora de Calzado Sandez" class="avatar-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="avatar-fallback" style="display: none;">
+            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" class="shoe-icon">
+              <path d="M8 44C8 40.5 11 38 15 38H48C53.5 38 57 40.5 57 44.5C57 47 55 49 51.5 49H13C9.8 49 8 47 8 44Z" stroke="url(#goldGrad)" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M15 38C17.5 31 20 22 23 18C24.5 16 27 16.5 29 19.5C31.5 23 35.5 27 42 29.5C46 31 51 33 53 38" stroke="url(#goldGrad)" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M25 26L31 23M29 31L36 27.5" stroke="url(#goldGrad)" stroke-width="2.4" stroke-linecap="round"/>
+              <defs>
+                <linearGradient id="goldGrad" x1="8" y1="16" x2="57" y2="49" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#FDE68A"/>
+                  <stop offset="0.5" stop-color="#F59E0B"/>
+                  <stop offset="1" stop-color="#D97706"/>
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+        </div>
+        <div class="verified-badge" title="Cuenta Oficial Verificada">
+          <svg viewBox="0 0 24 24" fill="none" class="verified-svg">
+            <path d="M9 12L11 14L15 10M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+      </div>
+
+      <h1 class="brand-title">
+        <span class="title-sub">Distribuidora de Calzado &bull; Desde 2008</span>
+        <span class="title-main">SANDEZ</span>
+      </h1>
+      <p class="brand-tagline">Mayorista de calzado en Cali. Estilo, calidad y los mejores precios para tu negocio o uso personal.</p>
+    </header>
+
+    <!-- Links Stack -->
+    <section class="links-section" aria-label="Enlaces oficiales">
+
+      <!-- OFFICIAL CATALOG FLYSTOCK (FEATURED) -->
+      <a href="https://distribuidora-sandez-2.flystock.com.co/097168b2" 
+         target="_blank" 
+         rel="noopener noreferrer" 
+         class="link-card card-catalog tilt-card reveal-item"
+         style="--delay: 0.16s"
+         id="catalog-link">
+        <div class="card-shine"></div>
+        <div class="card-border-glow"></div>
+
+        <div class="card-icon-box catalog-icon-box">
+          <span class="catalog-sparkle"></span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="brand-svg">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <path d="M16 10a4 4 0 0 1-8 0"/>
+          </svg>
+        </div>
+
+        <div class="card-content">
+          <div class="card-title-row">
+            <span class="card-title">Catálogo Oficial &bull; Tienda Online</span>
+          </div>
+          <span class="card-subtitle">Precios y Stock en tiempo real &bull; Ver modelos</span>
+        </div>
+
+        <div class="card-action-arrow">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M7 17L17 7M17 7H8M17 7V16"/>
+          </svg>
+        </div>
+      </a>
+
+      <!-- WHATSAPP DIRECT ACTION (From Google Maps Business Phone) -->
+      <a href="https://wa.me/573174196677?text=Hola%20Distribuidora%20de%20Calzado%20Sandez,%20quisiera%20recibir%20informaci%C3%B3n%20y%20cat%C3%A1logo%20de%20precios" 
+         target="_blank" 
+         rel="noopener noreferrer" 
+         class="link-card card-whatsapp tilt-card reveal-item"
+         style="--delay: 0.18s"
+         id="whatsapp-link">
+        <div class="card-shine"></div>
+        <div class="card-border-glow"></div>
+
+        <div class="card-icon-box wa-icon-box">
+          <span class="wa-live-dot" title="En línea"></span>
+          <svg viewBox="0 0 24 24" fill="currentColor" class="brand-svg">
+            <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2M12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 15 3.8 13.47 3.8 11.91C3.81 7.37 7.5 3.67 12.05 3.67M8.53 7.33C8.37 7.33 8.1 7.39 7.87 7.64C7.65 7.89 7 8.5 7 9.71C7 10.93 7.89 12.1 8.01 12.27C8.14 12.44 9.76 14.94 12.25 16C12.84 16.27 13.3 16.42 13.66 16.53C14.25 16.72 14.79 16.69 15.22 16.63C15.7 16.56 16.68 16.03 16.89 15.45C17.1 14.87 17.1 14.38 17.04 14.27C16.97 14.17 16.81 14.11 16.56 13.99C16.32 13.86 15.12 13.27 14.9 13.19C14.67 13.11 14.51 13.07 14.35 13.31C14.19 13.55 13.72 14.11 13.58 14.27C13.43 14.44 13.29 14.46 13.05 14.34C12.8 14.21 11.77 13.88 10.55 12.79C9.6 11.94 8.95 10.89 8.83 10.65C8.71 10.4 8.81 10.28 8.94 10.15C9.05 10.04 9.19 9.85 9.32 9.71C9.44 9.56 9.48 9.46 9.56 9.3C9.65 9.13 9.61 8.99 9.54 8.87C9.48 8.75 9.02 7.63 8.83 7.17C8.64 6.73 8.46 6.79 8.31 6.78C8.18 6.78 8.03 6.78 7.87 6.78L8.53 7.33Z"/>
+          </svg>
+        </div>
+
+        <div class="card-content">
+          <div class="card-title-row">
+            <span class="card-title">WhatsApp Oficial</span>
+            <span class="card-badge wa-badge">Atención Inmediata</span>
+          </div>
+          <span class="card-subtitle">+57 317 4196677 &bull; Asesoría &amp; Catálogo</span>
+        </div>
+
+        <div class="card-action-arrow">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M7 17L17 7M17 7H8M17 7V16"/>
+          </svg>
+        </div>
+      </a>
+
+      <!-- LOCATION & TRANSPORT POPUP WRAPPER -->
+      <div class="location-group reveal-item" style="--delay: 0.24s" id="location-group">
+        
+        <!-- Hover / Tap Ride-Hailing Popup Tooltip -->
+        <div class="transport-popup" id="transport-popup" role="tooltip">
+          <div class="popup-glow"></div>
+          <div class="popup-header">
+            <div class="ride-badges">
+              <span class="ride-pill uber">Uber</span>
+              <span class="ride-pill didi">DiDi</span>
+              <span class="ride-pill yango">Yango</span>
+            </div>
+            <button type="button" class="popup-close" id="popup-close" aria-label="Cerrar aviso">&times;</button>
+          </div>
+          <p class="popup-text">
+            <strong>¿Sabías que puedes encontrarnos en Uber, Didi o Yango?</strong>
+            Busque <span class="highlight-copy" id="copy-store-name" title="Clic para copiar nombre">"Distribuidora de Calzado Sandez"</span> en tu app de transporte preferida.
+          </p>
+          <div class="popup-footer">
+            <span class="copy-hint" id="copy-feedback">
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+              Toca el nombre para copiarlo
+            </span>
+          </div>
+          <div class="popup-arrow"></div>
+        </div>
+
+        <!-- Primary Location Card -->
+        <div class="location-card-wrapper">
+          <a href="https://maps.app.goo.gl/vHMteWymwLbj6or46" 
+             target="_blank" 
+             rel="noopener noreferrer" 
+             class="link-card card-maps tilt-card"
+             id="maps-link"
+             aria-describedby="transport-popup">
+            <div class="card-shine"></div>
+            <div class="card-border-glow"></div>
+            
+            <div class="card-icon-box maps-icon-box">
+              <span class="pin-pulse"></span>
+              <svg viewBox="0 0 24 24" fill="none" class="brand-svg">
+                <path d="M12 21C16 17 20 13.4183 20 9C20 4.58172 16.4183 1 12 1C7.58172 1 4 4.58172 4 9C4 13.4183 8 17 12 21Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="12" cy="9" r="3" stroke="currentColor" stroke-width="2"/>
+              </svg>
+            </div>
+
+            <div class="card-content">
+              <div class="card-title-row">
+                <span class="card-title">Ubicación &bull; Google Maps</span>
+                <span class="info-chip" id="info-trigger" title="Ver tip de transporte">
+                  <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <path d="M5 17H4a2 2 0 0 1-2-2v-4a2 2 0 0 1 1.44-1.92l2.36-4.72A2 2 0 0 1 7.59 3h8.82a2 2 0 0 1 1.79 1.11l2.36 4.72A2 2 0 0 1 22 11v4a2 2 0 0 1-2 2h-1"/>
+                    <circle cx="7" cy="17" r="2"/>
+                    <circle cx="17" cy="17" r="2"/>
+                  </svg>
+                  Uber / DiDi / Yango
+                </span>
+              </div>
+              <span class="card-subtitle">Cl. 12 #7-21 Local 2-23 &bull; Cali, Colombia</span>
+            </div>
+
+            <div class="card-action-arrow">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M7 17L17 7M17 7H8M17 7V16"/>
+              </svg>
+            </div>
+          </a>
+
+          <!-- Details Accordion: Address, Schedule & Phone -->
+          <div class="store-details-bar">
+            <div class="store-meta-grid">
+              <div class="meta-item">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" class="meta-icon">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <span class="meta-text" id="copy-address-btn" title="Clic para copiar dirección">
+                  Cl. 12 #7-21 Local 2-23, Comuna 3, Cali
+                </span>
+              </div>
+              <div class="meta-item">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" class="meta-icon">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+                <span class="meta-text">Lun - Sáb: 9:00 AM – 6:00 PM (Dom: Cerrado)</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Rate Us ("Califícanos") Action Button -->
+          <div class="rate-bar">
+            <div class="rate-info">
+              <div class="stars-animated" aria-hidden="true">
+                <span class="star" style="--s:1">&#9733;</span>
+                <span class="star" style="--s:2">&#9733;</span>
+                <span class="star" style="--s:3">&#9733;</span>
+                <span class="star" style="--s:4">&#9733;</span>
+                <span class="star" style="--s:5">&#9733;</span>
+              </div>
+              <span class="rate-question">5.0 en Google Maps</span>
+            </div>
+            <a href="https://maps.app.goo.gl/vHMteWymwLbj6or46" 
+               target="_blank" 
+               rel="noopener noreferrer" 
+               class="btn-rate"
+               id="btn-rate">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" class="rate-star-svg">
+                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+              </svg>
+              <span>Califícanos en Maps</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- DIRECT CALL BUTTON -->
+      <a href="tel:+573174196677" 
+         class="link-card card-phone tilt-card reveal-item" 
+         style="--delay: 0.3s">
+        <div class="card-shine"></div>
+        <div class="card-border-glow"></div>
+
+        <div class="card-icon-box phone-icon-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="brand-svg">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+        </div>
+
+        <div class="card-content">
+          <span class="card-title">Llamada Directa</span>
+          <span class="card-subtitle">317 4196677 &bull; Línea telefónica directa</span>
+        </div>
+
+        <div class="card-badge phone-badge">Llamar</div>
+
+        <div class="card-action-arrow">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M7 17L17 7M17 7H8M17 7V16"/>
+          </svg>
+        </div>
+      </a>
+
+      <!-- Section Divider -->
+      <div class="section-label reveal-item" style="--delay: 0.36s">
+        <span>Nuestras Redes Sociales</span>
+      </div>
+
+      <!-- INSTAGRAM -->
+      <a href="https://www.instagram.com/distribuidora_sandez_calzado/" 
+         target="_blank" 
+         rel="noopener noreferrer" 
+         class="link-card card-instagram tilt-card reveal-item" 
+         style="--delay: 0.42s">
+        <div class="card-shine"></div>
+        <div class="card-border-glow"></div>
+
+        <div class="card-icon-box ig-icon-box">
+          <svg viewBox="0 0 24 24" fill="none" class="brand-svg">
+            <rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="2"/>
+            <circle cx="12" cy="12" r="4.5" stroke="currentColor" stroke-width="2"/>
+            <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/>
+          </svg>
+        </div>
+
+        <div class="card-content">
+          <span class="card-title">Instagram</span>
+          <span class="card-subtitle">@distribuidora_sandez_calzado</span>
+        </div>
+
+        <div class="card-badge ig-badge">Catálogo &amp; Reels</div>
+
+        <div class="card-action-arrow">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M7 17L17 7M17 7H8M17 7V16"/>
+          </svg>
+        </div>
+      </a>
+
+      <!-- TIKTOK -->
+      <a href="https://www.tiktok.com/@sandez.sandez" 
+         target="_blank" 
+         rel="noopener noreferrer" 
+         class="link-card card-tiktok tilt-card reveal-item" 
+         style="--delay: 0.48s">
+        <div class="card-shine"></div>
+        <div class="card-border-glow"></div>
+
+        <div class="card-icon-box tt-icon-box">
+          <svg viewBox="0 0 24 24" fill="currentColor" class="brand-svg">
+            <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+          </svg>
+        </div>
+
+        <div class="card-content">
+          <span class="card-title">TikTok</span>
+          <span class="card-subtitle">@sandez.sandez</span>
+        </div>
+
+        <div class="card-badge tt-badge">Tendencias</div>
+
+        <div class="card-action-arrow">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M7 17L17 7M17 7H8M17 7V16"/>
+          </svg>
+        </div>
+      </a>
+
+      <!-- FACEBOOK -->
+      <a href="https://www.facebook.com/profile.php?id=61556453297350" 
+         target="_blank" 
+         rel="noopener noreferrer" 
+         class="link-card card-facebook tilt-card reveal-item" 
+         style="--delay: 0.54s">
+        <div class="card-shine"></div>
+        <div class="card-border-glow"></div>
+
+        <div class="card-icon-box fb-icon-box">
+          <svg viewBox="0 0 24 24" fill="currentColor" class="brand-svg">
+            <path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/>
+          </svg>
+        </div>
+
+        <div class="card-content">
+          <span class="card-title">Facebook</span>
+          <span class="card-subtitle">Distribuidora de Calzado Sandez</span>
+        </div>
+
+        <div class="card-badge fb-badge">Novedades</div>
+
+        <div class="card-action-arrow">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M7 17L17 7M17 7H8M17 7V16"/>
+          </svg>
+        </div>
+      </a>
+
+    </section>
+
+    <!-- Interactive Quick Transport Reminder Banner (Mobile & Desktop friendly) -->
+    <aside class="ride-banner reveal-item" style="--delay: 0.6s" id="ride-banner">
+      <div class="ride-banner-icon">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm1 14.93V14a1 1 0 0 0-2 0v2.93A8 8 0 0 1 4.07 11H7a1 1 0 0 0 0-2H4.07A8 8 0 0 1 11 4.07V7a1 1 0 0 0 2 0V4.07A8 8 0 0 1 19.93 9H17a1 1 0 0 0 0 2h2.93A8 8 0 0 1 13 16.93z"/>
+        </svg>
+      </div>
+      <div class="ride-banner-body">
+        <p>¿Vienes en <strong>Uber, DiDi o Yango</strong>? Solo escribe <strong>Distribuidora de Calzado Sandez</strong> o <strong>Cl. 12 #7-21</strong> como destino.</p>
+      </div>
+      <button type="button" class="btn-copy-dest" id="btn-copy-dest" title="Copiar destino para tu app de transporte">
+        <span>Copiar destino</span>
+      </button>
+    </aside>
+
+    <!-- Footer -->
+    <footer class="smartlink-footer reveal-item" style="--delay: 0.68s">
+      <button type="button" class="btn-share" id="btn-share">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/>
+          <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
+        </svg>
+        <span>Compartir Smartlink</span>
+      </button>
+      <p class="copyright">&copy; <span id="year"></span> Distribuidora de Calzado Sandez &bull; Cali, Colombia. Todos los derechos reservados.</p>
+    </footer>
+  </main>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#10B981" stroke-width="2.5">
+      <path d="M20 6L9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <span id="toast-msg">¡Copiado al portapapeles!</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
